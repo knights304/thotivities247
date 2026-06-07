@@ -1,0 +1,29 @@
+name: thotivities
+description: Thotivities The Freaky Content Roulette.
+publish_to: 'none'
+version: 2.0.0+3
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.2
+  screenshot: ^3.0.0
+  share_plus: ^9.0.0
+  path_provider: ^2.1.5
+  flutter_colorpicker: ^1.1.0
+  flutter_screen_recording: ^2.0.25
+  qr_flutter: ^4.1.0
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
